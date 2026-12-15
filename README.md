@@ -26,12 +26,13 @@
       "f0": 1,
       "license": "apache-2.0",
       "attribution": "WhaleVC Official",
+      "tags": ["男声", "角色"],
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/demo_voice.webp",
       "defaultPreset": {
         "pitch": 0,
-        "rms": 0.25,
-        "index": 0.2,
-        "protect": 0.4
+        "rms": 1.0,
+        "index": 0.3,
+        "protect": 0.33
       },
       "pth": {
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/v1/demo_voice.pth",

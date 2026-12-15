@@ -32,14 +32,15 @@ def main():
     p.add_argument("--index", type=pathlib.Path, help="可选：本地 .index 路径")
     p.add_argument("--index-url", help="可选：Release 上的 .index HTTPS 直链")
     p.add_argument("--cover-url", help="可选：封面图片 HTTPS 直链")
+    p.add_argument("--tags", help="可选：逗号分隔的分类标签（推荐：男声,女声,角色）")
     p.add_argument("--mirror-modelscope", help="可选：魔搭镜像直链（国内加速）")
     p.add_argument("--version", default="v2", choices=["v1", "v2"])
     p.add_argument("--sample-rate", type=int, default=48000, choices=[32000, 40000, 48000])
     p.add_argument("--license", default="apache-2.0")
     p.add_argument("--pitch", type=int, default=0)
-    p.add_argument("--rms", type=float, default=0.25)
-    p.add_argument("--index-rate", type=float, default=0.2)
-    p.add_argument("--protect", type=float, default=0.4)
+    p.add_argument("--rms", type=float, default=1.0)
+    p.add_argument("--index-rate", type=float, default=0.3)
+    p.add_argument("--protect", type=float, default=0.33)
     p.add_argument("--attribution", default="WhaleVC Official")
     p.add_argument("--catalog", type=pathlib.Path, default=pathlib.Path("catalog.json"))
     args = p.parse_args()
@@ -67,6 +68,14 @@ def main():
         },
         "pth": file_meta(args.pth, args.pth_url),
     }
+    if args.tags:
+        tags = []
+        for raw in args.tags.replace("，", ",").split(","):
+            t = raw.strip()
+            if t and t not in tags:
+                tags.append(t)
+        if tags:
+            entry["tags"] = tags
     if args.index:
         if not args.index_url:
             raise SystemExit("指定 --index 时必须同时指定 --index-url")
