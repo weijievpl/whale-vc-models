@@ -245,6 +245,186 @@
         "sha256": "793d015e1cfdfed9867b603baf4cd613f07befb954399ec6fd83d2dc75aa3bfa",
         "size": 55732739
       }
+    },
+    {
+      "id": "vctk_p340_young_female",
+      "name": "少女·清甜（VCTK p340）",
+      "artifact": "pth",
+      "version": "v2",
+      "sampleRate": 40000,
+      "f0": 1,
+      "license": "apache-2.0",
+      "licenseUrl": "https://huggingface.co/Nekochu/RVC-VCTK_Voice-sample",
+      "attribution": "Nekochu (Apache-2.0); trained on CSTR VCTK Corpus (CC BY 4.0, University of Edinburgh); speaker p340，18 岁，女，爱尔兰口音.",
+      "tags": [
+        "角色模型",
+        "女声",
+        "英文",
+        "少女"
+      ],
+      "refF0Hz": 210.5,
+      "recommendedPitch": 0,
+      "recommendedIndexRate": 0.3,
+      "defaultPreset": {
+        "pitch": 0,
+        "rms": 0.5,
+        "index": 0.3,
+        "protect": 0.33
+      },
+      "pth": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p340_young_female.pth",
+        "sha256": "45fcf915660ad3c549682ef2a24368f28ebdb0bea1278760862cf84f8bf76291",
+        "size": 55193241
+      },
+      "index": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p340_young_female.index",
+        "sha256": "344f1d4eaf743c8d490af3442399f541ff38743b56f6571d4f89d8ce22cedea0",
+        "size": 128965899
+      }
+    },
+    {
+      "id": "vctk_p323_young_female",
+      "name": "少女·明亮（VCTK p323）",
+      "artifact": "pth",
+      "version": "v2",
+      "sampleRate": 40000,
+      "f0": 1,
+      "license": "apache-2.0",
+      "licenseUrl": "https://huggingface.co/Nekochu/RVC-VCTK_Voice-sample",
+      "attribution": "Nekochu (Apache-2.0); trained on CSTR VCTK Corpus (CC BY 4.0, University of Edinburgh); speaker p323，19 岁，女，南非口音.",
+      "tags": [
+        "角色模型",
+        "女声",
+        "英文",
+        "少女"
+      ],
+      "refF0Hz": 219.2,
+      "recommendedPitch": 0,
+      "recommendedIndexRate": 0.3,
+      "defaultPreset": {
+        "pitch": 0,
+        "rms": 0.5,
+        "index": 0.3,
+        "protect": 0.33
+      },
+      "pth": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p323_young_female.pth",
+        "sha256": "5edc1ae904788127fdb9da9c29611582e701a64c3011e51ab476df487eee51e9",
+        "size": 55193241
+      },
+      "index": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p323_young_female.index",
+        "sha256": "8290dbdbb0244b01303e57f4acdac6e7651a41427590b342e5a75f43cf24832d",
+        "size": 194859419
+      }
+    },
+    {
+      "id": "vctk_p280_mature_female",
+      "name": "知性女声（VCTK p280）",
+      "artifact": "pth",
+      "version": "v2",
+      "sampleRate": 40000,
+      "f0": 1,
+      "license": "apache-2.0",
+      "licenseUrl": "https://huggingface.co/Nekochu/RVC-VCTK_Voice-sample",
+      "attribution": "Nekochu (Apache-2.0); trained on CSTR VCTK Corpus (CC BY 4.0, University of Edinburgh); speaker p280，25 岁，女，法国口音.",
+      "tags": [
+        "角色模型",
+        "女声",
+        "英文",
+        "知性"
+      ],
+      "refF0Hz": 181.8,
+      "recommendedPitch": 0,
+      "recommendedIndexRate": 0.3,
+      "defaultPreset": {
+        "pitch": 0,
+        "rms": 0.5,
+        "index": 0.3,
+        "protect": 0.33
+      },
+      "pth": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p280_mature_female.pth",
+        "sha256": "bbbb0b7ae3e22d7f951ca67eec31a18bcceaba7a38578423b27fe152bba33956",
+        "size": 55193241
+      },
+      "index": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p280_mature_female.index",
+        "sha256": "ed502a4473864a2b2712fb6a1a4a14158cd60233d8e4a49316a2c999f63d4f80",
+        "size": 172532499
+      }
+    },
+    {
+      "id": "vctk_p226_male",
+      "name": "青年男声·清朗（VCTK p226）",
+      "artifact": "pth",
+      "version": "v2",
+      "sampleRate": 40000,
+      "f0": 1,
+      "license": "apache-2.0",
+      "licenseUrl": "https://huggingface.co/Nekochu/RVC-VCTK_Voice-sample",
+      "attribution": "Nekochu (Apache-2.0); trained on CSTR VCTK Corpus (CC BY 4.0, University of Edinburgh); speaker p226，22 岁，男，英国萨里口音.",
+      "tags": [
+        "角色模型",
+        "男声",
+        "英文",
+        "青年"
+      ],
+      "refF0Hz": 115.1,
+      "recommendedPitch": 0,
+      "recommendedIndexRate": 0.3,
+      "defaultPreset": {
+        "pitch": 0,
+        "rms": 0.5,
+        "index": 0.3,
+        "protect": 0.33
+      },
+      "pth": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p226_male.pth",
+        "sha256": "3c4c2e8ea977d7c08793126aace4baa47028b4c1bf7cd46ae5a9c359b0216693",
+        "size": 55193241
+      },
+      "index": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p226_male.index",
+        "sha256": "7f556465f2e5a2ba67c05eb0a03b6b3b2a64f91218fd221a44ab8b8b801e7d50",
+        "size": 143140059
+      }
+    },
+    {
+      "id": "vctk_p274_male",
+      "name": "青年男声·沉稳（VCTK p274）",
+      "artifact": "pth",
+      "version": "v2",
+      "sampleRate": 40000,
+      "f0": 1,
+      "license": "apache-2.0",
+      "licenseUrl": "https://huggingface.co/Nekochu/RVC-VCTK_Voice-sample",
+      "attribution": "Nekochu (Apache-2.0); trained on CSTR VCTK Corpus (CC BY 4.0, University of Edinburgh); speaker p274，22 岁，男，英国埃塞克斯口音.",
+      "tags": [
+        "角色模型",
+        "男声",
+        "英文",
+        "青年"
+      ],
+      "refF0Hz": 104.6,
+      "recommendedPitch": 0,
+      "recommendedIndexRate": 0.3,
+      "defaultPreset": {
+        "pitch": 0,
+        "rms": 0.5,
+        "index": 0.3,
+        "protect": 0.33
+      },
+      "pth": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p274_male.pth",
+        "sha256": "bcba880bf4d0a51598b69fe68b8c128ab95a9aae4c6d39add61dd4f847275c66",
+        "size": 55193241
+      },
+      "index": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p274_male.index",
+        "sha256": "8ee0b2591ab580531d8759db688cf7499bd79a0933aafc0cc48f414820ed44ef",
+        "size": 191954979
+      }
     }
   ]
 }
