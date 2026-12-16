@@ -30,12 +30,18 @@
       "pth": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/female_gentle/model.pth",
         "sha256": "efa6ac5c04846d1b09b3e0eb1485ed6828f5cb24ef5392c3c1e1460c36263454",
-        "size": 55223661
+        "size": 55223661,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_female_gentle.pth"
+        }
       },
       "index": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/female_gentle/model.index",
         "sha256": "bc08e2dd3caf9883cd0175627e42cc60d93b816bfd9c90ccd84d4cc5be0fb633",
-        "size": 45909856
+        "size": 45909856,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_female_gentle.index"
+        }
       }
     },
     {
@@ -66,12 +72,18 @@
       "pth": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/female_bright/model.pth",
         "sha256": "0247e19b5fb4a5a2da05c7b4032f3e55273a59151cd77a81afa4fadcb3881f38",
-        "size": 55223661
+        "size": 55223661,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_female_bright.pth"
+        }
       },
       "index": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/female_bright/model.index",
         "sha256": "2f408986fa18b57632e44e536cac80fdf92af508df0b3f1c595b2485c793d18d",
-        "size": 53573304
+        "size": 53573304,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_female_bright.index"
+        }
       }
     },
     {
@@ -102,12 +114,18 @@
       "pth": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/male_deep/model.pth",
         "sha256": "b4f7c8bab1774a378829428588fc18abc690b63987f40040ccb3046bec31c237",
-        "size": 55223661
+        "size": 55223661,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_male_deep.pth"
+        }
       },
       "index": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/male_deep/model.index",
         "sha256": "62e333e6ff4ced95391430e372b80ebf11ffb55c6f3b41058635ccc24de64ff0",
-        "size": 53790984
+        "size": 53790984,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_male_deep.index"
+        }
       }
     },
     {
@@ -138,12 +156,18 @@
       "pth": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/male_young/model.pth",
         "sha256": "ecb127c036d85e125679d0bbdada4d6a8ce21eae6880d90b47e6430cba950917",
-        "size": 55223661
+        "size": 55223661,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_male_young.pth"
+        }
       },
       "index": {
         "url": "https://modelscope.cn/models/YinLai/yinlai-rvc-voices/resolve/master/male_young/model.index",
         "sha256": "e2d54bcf62b34e46cf077b0b1b23e01ce5e60a4fe314f32b82a5af6ba9ada926",
-        "size": 46686392
+        "size": 46686392,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_male_young.index"
+        }
       }
     },
     {
@@ -173,12 +197,53 @@
       "pth": {
         "url": "https://huggingface.co/maotianchen/maobailing_rvc/resolve/main/maobailing_rvc.pth",
         "sha256": "c386a153eace55a15cc50b02d102732fa08c1c6a144184be3424c2188a46867c",
-        "size": 55225035
+        "size": 55225035,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/maobailing.pth"
+        }
       },
       "index": {
         "url": "https://huggingface.co/maotianchen/maobailing_rvc/resolve/main/maobailing_rvc.index",
         "sha256": "a9a17b93dc6d7d078d413dacf4c855e02685fa3000d5b64bf2bb1faa82ba43fa",
-        "size": 92566459
+        "size": 92566459,
+        "mirrors": {
+          "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/maobailing.index"
+        }
+      }
+    },
+    {
+      "id": "rio",
+      "name": "Rio 男声中音",
+      "artifact": "pth",
+      "version": "v2",
+      "sampleRate": 48000,
+      "f0": 1,
+      "license": "cc-by-4.0",
+      "licenseUrl": "https://huggingface.co/Alpha-Humana/RVC_v2_Rio",
+      "attribution": "Rio Dell (Alpha-Humana), RVC Virtual Rio v1.1, CC BY 4.0; base model CSTR VCTK Corpus (CC BY 4.0).",
+      "tags": [
+        "角色模型",
+        "男声",
+        "英文",
+        "中音"
+      ],
+      "recommendedPitch": 0,
+      "recommendedIndexRate": 0.5,
+      "defaultPreset": {
+        "pitch": 0,
+        "rms": 0.5,
+        "index": 0.5,
+        "protect": 0.33
+      },
+      "pth": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/rio.pth",
+        "sha256": "264fb9e25b828be5bfa6e995a7167bccf15dcc27bd079ea40030431f5ac1a57f",
+        "size": 57551491
+      },
+      "index": {
+        "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/rio.index",
+        "sha256": "793d015e1cfdfed9867b603baf4cd613f07befb954399ec6fd83d2dc75aa3bfa",
+        "size": 55732739
       }
     }
   ]
