@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "roles": [
     {
       "id": "yinlai_female_gentle",
@@ -42,7 +42,8 @@
         "mirrors": {
           "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_female_gentle.index"
         }
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_female_gentle.webp"
     },
     {
       "id": "yinlai_female_bright",
@@ -84,7 +85,8 @@
         "mirrors": {
           "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_female_bright.index"
         }
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_female_bright.webp"
     },
     {
       "id": "yinlai_male_deep",
@@ -126,7 +128,8 @@
         "mirrors": {
           "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_male_deep.index"
         }
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_male_deep.webp"
     },
     {
       "id": "yinlai_male_young",
@@ -168,7 +171,8 @@
         "mirrors": {
           "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/yinlai_male_young.index"
         }
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_male_young.webp"
     },
     {
       "id": "maobailing",
@@ -209,7 +213,8 @@
         "mirrors": {
           "github": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/maobailing.index"
         }
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/maobailing.webp"
     },
     {
       "id": "rio",
@@ -244,7 +249,8 @@
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v1/rio.index",
         "sha256": "793d015e1cfdfed9867b603baf4cd613f07befb954399ec6fd83d2dc75aa3bfa",
         "size": 55732739
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/rio.webp"
     },
     {
       "id": "vctk_p340_young_female",
@@ -262,7 +268,7 @@
         "英文",
         "少女"
       ],
-      "refF0Hz": 210.5,
+      "refF0Hz": 211.1,
       "recommendedPitch": 0,
       "recommendedIndexRate": 0.3,
       "defaultPreset": {
@@ -280,7 +286,8 @@
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p340_young_female.index",
         "sha256": "344f1d4eaf743c8d490af3442399f541ff38743b56f6571d4f89d8ce22cedea0",
         "size": 128965899
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p340_young_female.webp"
     },
     {
       "id": "vctk_p323_young_female",
@@ -298,7 +305,7 @@
         "英文",
         "少女"
       ],
-      "refF0Hz": 219.2,
+      "refF0Hz": 219.8,
       "recommendedPitch": 0,
       "recommendedIndexRate": 0.3,
       "defaultPreset": {
@@ -316,7 +323,8 @@
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p323_young_female.index",
         "sha256": "8290dbdbb0244b01303e57f4acdac6e7651a41427590b342e5a75f43cf24832d",
         "size": 194859419
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p323_young_female.webp"
     },
     {
       "id": "vctk_p280_mature_female",
@@ -334,7 +342,7 @@
         "英文",
         "知性"
       ],
-      "refF0Hz": 181.8,
+      "refF0Hz": 181.9,
       "recommendedPitch": 0,
       "recommendedIndexRate": 0.3,
       "defaultPreset": {
@@ -352,7 +360,8 @@
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p280_mature_female.index",
         "sha256": "ed502a4473864a2b2712fb6a1a4a14158cd60233d8e4a49316a2c999f63d4f80",
         "size": 172532499
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p280_mature_female.webp"
     },
     {
       "id": "vctk_p226_male",
@@ -370,7 +379,7 @@
         "英文",
         "青年"
       ],
-      "refF0Hz": 115.1,
+      "refF0Hz": 113.5,
       "recommendedPitch": 0,
       "recommendedIndexRate": 0.3,
       "defaultPreset": {
@@ -388,7 +397,8 @@
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p226_male.index",
         "sha256": "7f556465f2e5a2ba67c05eb0a03b6b3b2a64f91218fd221a44ab8b8b801e7d50",
         "size": 143140059
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p226_male.webp"
     },
     {
       "id": "vctk_p274_male",
@@ -406,7 +416,7 @@
         "英文",
         "青年"
       ],
-      "refF0Hz": 104.6,
+      "refF0Hz": 103.7,
       "recommendedPitch": 0,
       "recommendedIndexRate": 0.3,
       "defaultPreset": {
@@ -424,7 +434,8 @@
         "url": "https://github.com/weijievpl/whale-vc-models/releases/download/voices-v2/vctk_p274_male.index",
         "sha256": "8ee0b2591ab580531d8759db688cf7499bd79a0933aafc0cc48f414820ed44ef",
         "size": 191954979
-      }
+      },
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p274_male.webp"
     }
   ]
 }

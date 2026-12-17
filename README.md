@@ -47,4 +47,8 @@
 }
 ```
 
+## 内置音色封面
+
+`covers/<id>.webp` 为 1024×1024 WebP 封面（单张 < 100 KB），由 `tools/gen_covers.py` 程序化生成，**CC0-1.0** 贡献；不含外部图片/角色/商标。设计与规格见 [`covers/README.md`](covers/README.md)。`catalog.json` 的 `coverUrl` 指向 `https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/<id>.webp`。
+
 > **许可白名单**：`apache-2.0`, `mit`, `bsd-2-clause`, `bsd-3-clause`, `cc0-1.0`, `cc-by-4.0`, `isc`, `unlicense`, `gpl-3.0`, `gpl-3.0-only`, `lgpl-3.0`。
