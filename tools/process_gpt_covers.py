@@ -83,14 +83,18 @@ def clean_outer_ring(arr, ring_px=12, threshold=238):
     return out
 
 def enforce_outer_ring(arr, ring_px=12, ceiling=225):
-    """把外圈 ring_px 像素的每个通道钳到 ceiling 以下，保证 WebP 压缩后也不出现 near-white。"""
-    out = arr.astype(np.uint8).copy()
+    """把外圈 ring_px 像素里仍偏白（min channel >= 238）的像素按比例压暗，保留色相，避免灰角。"""
+    out = arr.astype(np.float32).copy()
     h, w = out.shape[:2]
     ring = np.zeros((h, w), dtype=bool)
     ring[:ring_px, :] = True; ring[-ring_px:, :] = True
     ring[:, :ring_px] = True; ring[:, -ring_px:] = True
-    out[ring] = np.minimum(out[ring], ceiling)
-    return out
+    bright = ring & (out.min(axis=-1) >= 225)
+    if bright.any():
+        # 以 max 通道缩放到 ceiling 以下，保持色相
+        scale = np.minimum(1.0, (ceiling - 2) / np.maximum(out[bright].max(axis=-1, keepdims=True), 1.0))
+        out[bright] = out[bright] * scale
+    return np.clip(out, 0, 255).astype(np.uint8)
 
 def detect_crop(arr):
     white = near_white(arr)
@@ -145,7 +149,7 @@ def process_one(src: Path, dst: Path, dry=False):
     out = Image.fromarray(cropped, "RGB").resize((1024, 1024), Image.LANCZOS)
     # 外圈再清一次：把残留的偏白像素替换为最近的非白像素，并钳制外圈亮度，保证 ring_white=0.0
     a = clean_outer_ring(np.array(out), ring_px=12, threshold=238)
-    a = enforce_outer_ring(a, ring_px=12, ceiling=225)
+    a = enforce_outer_ring(a, ring_px=12, ceiling=235)
     out = Image.fromarray(a, "RGB")
     def ring_white_of(img):
         aa = np.array(img.convert("RGB"))
@@ -163,8 +167,9 @@ def process_one(src: Path, dst: Path, dry=False):
         quality -= 5
     # 保存后复读校验；若 WebP 压缩又带出 near-white，再降一档外圈亮度重存
     ring_white = ring_white_of(Image.open(dst))
-    if ring_white > 0:
-        a = enforce_outer_ring(np.array(Image.open(dst).convert("RGB")), ring_px=12, ceiling=210)
+    for ceiling in (225, 218, 210):
+        if ring_white == 0: break
+        a = enforce_outer_ring(np.array(Image.open(dst).convert("RGB")), ring_px=12, ceiling=ceiling)
         Image.fromarray(a, "RGB").save(dst, "WEBP", quality=quality, method=6)
         ring_white = ring_white_of(Image.open(dst))
     return dict(src=str(src), crop=did_crop, ring_white=round(ring_white, 4), size=dst.stat().st_size,
