@@ -287,7 +287,8 @@
         "sha256": "344f1d4eaf743c8d490af3442399f541ff38743b56f6571d4f89d8ce22cedea0",
         "size": 128965899
       },
-      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p340_young_female.webp"
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p340_young_female.webp",
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p340_young_female.m4a"
     },
     {
       "id": "vctk_p323_young_female",
@@ -324,7 +325,8 @@
         "sha256": "8290dbdbb0244b01303e57f4acdac6e7651a41427590b342e5a75f43cf24832d",
         "size": 194859419
       },
-      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p323_young_female.webp"
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p323_young_female.webp",
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p323_young_female.m4a"
     },
     {
       "id": "vctk_p280_mature_female",
@@ -361,7 +363,8 @@
         "sha256": "ed502a4473864a2b2712fb6a1a4a14158cd60233d8e4a49316a2c999f63d4f80",
         "size": 172532499
       },
-      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p280_mature_female.webp"
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p280_mature_female.webp",
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p280_mature_female.m4a"
     },
     {
       "id": "vctk_p226_male",
@@ -398,7 +401,8 @@
         "sha256": "7f556465f2e5a2ba67c05eb0a03b6b3b2a64f91218fd221a44ab8b8b801e7d50",
         "size": 143140059
       },
-      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p226_male.webp"
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p226_male.webp",
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p226_male.m4a"
     },
     {
       "id": "vctk_p274_male",
@@ -435,7 +439,8 @@
         "sha256": "8ee0b2591ab580531d8759db688cf7499bd79a0933aafc0cc48f414820ed44ef",
         "size": 191954979
       },
-      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p274_male.webp"
+      "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p274_male.webp",
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p274_male.m4a"
     }
   ]
 }
