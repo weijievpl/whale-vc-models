@@ -50,7 +50,7 @@
 ## 内置音色封面与试听
 
 - **封面**：`covers/<id>.webp` 为 1024×1024 WebP 封面（单张 51–78 KB），当前为项目负责人提供的「3D 琉璃声波」系列，经 `tools/process_gpt_covers.py` 裁白边/填角/压 WebP 处理（外圈 `ring_white = 0.0`）；不含外部图片/角色/商标。旧版程序化「深海声纹」生成器保留在 `tools/gen_covers.py` 作为 fallback。详见 [`covers/README.md`](covers/README.md)。
-- **试听**：`previews/<id>.m4a` 为 5 秒试听（AAC 96 kbps、-16 LUFS、约 62–65 KB）；当前 11 声全部已上线（VCTK 5 + YinLai 4 + 猫白灵 + Rio）。详见 [`previews/README.md`](previews/README.md)。
+- **试听**：`previews/<id>.m4a` 为 4–6 秒整句试听（AAC 96 kbps、-16 LUFS、约 55–70 KB）；当前 11 声全部已上线（VCTK 5 为说话人原声，YinLai 4 + 猫白灵 + Rio 为模型转换示例）。详见 [`previews/README.md`](previews/README.md)。
 - `catalog.json` 的 `coverUrl` / `previewAudioUrl` 均指向 `https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/...`。
 
 > **许可白名单**：`apache-2.0`, `mit`, `bsd-2-clause`, `bsd-3-clause`, `cc0-1.0`, `cc-by-4.0`, `isc`, `unlicense`, `gpl-3.0`, `gpl-3.0-only`, `lgpl-3.0`。
