@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "roles": [
     {
       "id": "yinlai_female_gentle",
@@ -44,7 +44,8 @@
         }
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_female_gentle.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_female_gentle.m4a?v=20261218"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_female_gentle.m4a?v=20261218",
+      "previewSource": "conversion"
     },
     {
       "id": "yinlai_female_bright",
@@ -88,7 +89,8 @@
         }
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_female_bright.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_female_bright.m4a?v=20261218"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_female_bright.m4a?v=20261218",
+      "previewSource": "conversion"
     },
     {
       "id": "yinlai_male_deep",
@@ -132,7 +134,8 @@
         }
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_male_deep.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_male_deep.m4a?v=20261218"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_male_deep.m4a?v=20261218",
+      "previewSource": "conversion"
     },
     {
       "id": "yinlai_male_young",
@@ -176,7 +179,8 @@
         }
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/yinlai_male_young.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_male_young.m4a?v=20261218"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/yinlai_male_young.m4a?v=20261218",
+      "previewSource": "conversion"
     },
     {
       "id": "maobailing",
@@ -219,7 +223,8 @@
         }
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/maobailing.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/maobailing.m4a?v=20261218"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/maobailing.m4a?v=20261218",
+      "previewSource": "conversion"
     },
     {
       "id": "rio",
@@ -256,7 +261,8 @@
         "size": 55732739
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/rio.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/rio.m4a?v=20261218"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/rio.m4a?v=20261218",
+      "previewSource": "conversion"
     },
     {
       "id": "vctk_p340_young_female",
@@ -294,7 +300,8 @@
         "size": 128965899
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p340_young_female.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p340_young_female.m4a"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p340_young_female.m4a",
+      "previewSource": "speaker"
     },
     {
       "id": "vctk_p323_young_female",
@@ -332,7 +339,8 @@
         "size": 194859419
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p323_young_female.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p323_young_female.m4a"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p323_young_female.m4a",
+      "previewSource": "speaker"
     },
     {
       "id": "vctk_p280_mature_female",
@@ -370,7 +378,8 @@
         "size": 172532499
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p280_mature_female.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p280_mature_female.m4a"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p280_mature_female.m4a",
+      "previewSource": "speaker"
     },
     {
       "id": "vctk_p226_male",
@@ -408,7 +417,8 @@
         "size": 143140059
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p226_male.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p226_male.m4a"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p226_male.m4a",
+      "previewSource": "speaker"
     },
     {
       "id": "vctk_p274_male",
@@ -446,7 +456,8 @@
         "size": 191954979
       },
       "coverUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/covers/vctk_p274_male.webp",
-      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p274_male.m4a"
+      "previewAudioUrl": "https://raw.githubusercontent.com/weijievpl/whale-vc-models/main/previews/vctk_p274_male.m4a",
+      "previewSource": "speaker"
     }
   ]
 }
